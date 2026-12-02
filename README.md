@@ -1,8 +1,8 @@
 # 奥马哈来信 · Buffett Letters
 
-一个基于 [奥马哈来信](https://omaha-letters-buffett.vercel.app/) 的开源 Agent Skill。用它查巴菲特原话、跨年读信，或者用股东信里的方法分析一家企业。支持中文与英文提问。
+一个基于 [奥马哈来信](https://omaha-letters-buffett.vercel.app/) 的开源 Agent Skill。用它查投资术语、核对巴菲特原话、跨年读信，或者用股东信里的方法分析一家企业。支持中文与英文提问。
 
-An open-source Agent Skill for finding Buffett's words in context, tracing changes in his thinking, and analyzing a business with the framework documented in his letters.
+An open-source Agent Skill for looking up investing terms, finding Buffett's words in context, tracing changes in his thinking, and analyzing a business with the framework documented in his letters.
 
 ## 安装 · Install
 
@@ -32,6 +32,7 @@ Codex 将技能文件夹复制到 `~/.agents/skills/` 或项目下的 `.agents/s
 
 ## 试试这些问题 · Try it
 
+- “护城河是什么意思？”也可以只输入“护城河”、“護城河”或“economic moat”。[打开投资术语词典](buffett-letters/references/wiki/concepts.md)
 - “巴菲特说的所有者收益包含什么？给我英文原文的出处，并说明维持性资本开支怎么处理。”
 - “从登普斯特、伯克希尔纺织到喜诗糖果，给我一条看懂投资方法变化的读信路线。”
 - “按巴菲特的框架拆这家公司。用最新可取得的年报解释它怎样赚钱，什么证据支持护城河，以及什么情况能推翻你的结论。”

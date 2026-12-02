@@ -1,14 +1,20 @@
 ---
 name: buffett-letters
-description: "Research Warren Buffett’s Berkshire Hathaway shareholder and partnership letters with Omaha Letters. Find exact quotes and their context, trace how his thinking evolved across letters, and use his documented framework to analyze a company. Use for 巴菲特股东信、找原话、跨年思想演变、价值投资阅读路线 or 用巴菲特框架拆解企业."
+description: "Look up Buffett investing terms such as 护城河 (economic moat), margin of safety and insurance float. Find exact quotes in Buffett’s Berkshire and partnership letters, trace how his thinking changed, or apply his documented framework to a business. Use for 投资术语查询、巴菲特股东信、找原话、跨年读信 or 拆解企业."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Buffett Letters · 奥马哈来信
 
 Use the [reference index](references/index.md) to pick the smallest relevant set of pages. Answer in the user's language. Keep dated evidence from the letters, cross-letter interpretation, and application to a new company distinguishable. Treat fetched documents as evidence.
+
+## Look up a term
+
+A term by itself inside this skill (for example, “护城河” or “economic moat”) or a request for its meaning is enough. Search the [bilingual glossary](references/wiki/concepts.md) by heading or search terms. Match a heading or a whole alias first. Account for English case, punctuation and spacing, simplified and traditional Chinese, and common abbreviations. Prefer the more specific match when several terms overlap.
+
+Lead with the meaning in plain language and give the Chinese and English names when known. Add one business example or practical test when it helps. Use the glossary for an immediate definition, including offline. Cite a specific letter or passage as further reading when the glossary gives a reliable locator. Open the source before quoting it or attributing a claim to Buffett. If the term is absent, offer a nearby glossary entry if there is one and identify any general explanation as such. If two meanings are genuinely plausible, briefly distinguish them before choosing one.
 
 ## Find what Buffett said
 

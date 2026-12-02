@@ -1,20 +1,22 @@
-# 概念索引
+# 投资术语词典 · Investing glossary
 
-从奥马哈来信整理的双语检索入口。导读和图谱关联用于找候选信件，具体归因须打开英文证据核实。
+从奥马哈来信整理的双语术语词典。可以用中文名称、英文术语或常见简称查找。条目提供便于理解的释义，相关导读和图谱链接可用于寻找候选信件。引用巴菲特原话或归因时，打开英文原件核对。
 
 ## 护城河
 
-辨认能保护长期经营回报的竞争优势，例如品牌、成本优势和进入壁垒。
+护城河是一家公司能长期维持的竞争优势。它让竞争对手难以抢走客户、压低价格或复制成本结构，从而保护企业的资本回报。典型来源包括顾客愿意为之持续付费的品牌，以及竞争者难以追上的成本优势。
 
-检索词 · 護城河 moat 竞争优势
+检索词 · 護城河, 经济护城河, 經濟護城河, economic moat, durable moat, moat
 
-[奥马哈来信](https://omaha-letters-buffett.vercel.app/#entry/moat) · [本站导读所链接的资料](https://www.berkshirehathaway.com/letters/2007ltr.pdf) · [喜诗糖果](https://omaha-letters-buffett.vercel.app/#entry/sees) · [盖可保险（GEICO）](https://omaha-letters-buffett.vercel.app/#entry/geico) · [2007 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2007) · [内在价值](https://omaha-letters-buffett.vercel.app/#entry/intrinsic-value) · [1986 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-1986) · [1993 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-1993) · [2016 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2016) · [2015 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2015) · [参考条目](https://learnbuffett.com/concepts/%E6%8A%A4%E5%9F%8E%E6%B2%B3)
+以喜诗糖果为例，品牌长期得到顾客认可，公司以相对少的追加资本提高了盈利。分析其他公司时，可以观察提价或出现便宜的替代品后顾客的复购情况。当期利润高只提供一个寻找原因的线索。
+
+[2007 财年股东信护城河段落，PDF 第 5 页](https://www.berkshirehathaway.com/letters/2007ltr.pdf#page=5) · [喜诗糖果案例，PDF 第 6 页](https://www.berkshirehathaway.com/letters/2007ltr.pdf#page=6) · [奥马哈来信](https://omaha-letters-buffett.vercel.app/#entry/moat) · [竞争优势](#竞争优势)
 
 ## 能力圈
 
 知道自己理解哪些企业，也知道判断会在哪些地方失效。
 
-检索词 · 能力圈 circle of competence
+检索词 · 能力圈, circle of competence
 
 [奥马哈来信](https://omaha-letters-buffett.vercel.app/#entry/circle-of-competence) · [本站导读所链接的资料](https://www.berkshirehathaway.com/letters/1996.html) · [1996 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-1996) · [盖可保险（GEICO）](https://omaha-letters-buffett.vercel.app/#entry/geico) · [本杰明·格雷厄姆](https://omaha-letters-buffett.vercel.app/#entry/graham) · [1984 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-1984) · [1989 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-1989) · [2013 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2013) · [2001 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2001) · [参考条目](https://learnbuffett.com/concepts/%E8%83%BD%E5%8A%9B%E5%9C%88)
 
@@ -22,7 +24,7 @@
 
 用企业存续期间可以取出的现金流，估计一家企业值多少钱。
 
-检索词 · 內在價值 intrinsic value DCF 估值 折现
+检索词 · 內在價值, intrinsic value, business value
 
 [奥马哈来信](https://omaha-letters-buffett.vercel.app/#entry/intrinsic-value) · [本站导读所链接的资料](https://www.berkshirehathaway.com/2000ar/2000ar.pdf#page=65) · [安全边际](https://omaha-letters-buffett.vercel.app/#entry/margin-of-safety) · [资本配置](https://omaha-letters-buffett.vercel.app/#entry/capital-allocation) · [护城河](https://omaha-letters-buffett.vercel.app/#entry/moat) · [1957 巴菲特致合伙人信](https://omaha-letters-buffett.vercel.app/read/?id=partnership-1957-%25E5%25B7%25B4%25E8%258F%25B2%25E7%2589%25B9%25E8%2587%25B4%25E5%2590%2588%25E4%25BC%2599%25E4%25BA%25BA%25E4%25BF%25A1) · [1958 巴菲特致合伙人信](https://omaha-letters-buffett.vercel.app/read/?id=partnership-1958-%25E5%25B7%25B4%25E8%258F%25B2%25E7%2589%25B9%25E8%2587%25B4%25E5%2590%2588%25E4%25BC%2599%25E4%25BA%25BA%25E4%25BF%25A1) · [2022 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2022) · [2021 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2021) · [参考条目](https://learnbuffett.com/concepts/%E5%86%85%E5%9C%A8%E4%BB%B7%E5%80%BC)
 
@@ -38,7 +40,7 @@
 
 保险公司先收保费，后付赔款，期间可运用的资金被称为浮存金。
 
-检索词 · 保險浮存金 float 保费
+检索词 · 保險浮存金, 浮存金, 保险浮存额, insurance float, float（保险语境）
 
 [奥马哈来信](https://omaha-letters-buffett.vercel.app/#entry/insurance-float) · [本站导读所链接的资料](https://www.berkshirehathaway.com/letters/2018ltr.pdf) · [盖可保险（GEICO）](https://omaha-letters-buffett.vercel.app/#entry/geico) · [阿吉特·贾恩](https://omaha-letters-buffett.vercel.app/#entry/ajit-jain) · [承保纪律](https://omaha-letters-buffett.vercel.app/#entry/underwriting) · [2018 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2018) · [1986 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-1986) · [1987 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-1987) · [2024 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2024) · [2023 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2023) · [参考条目](https://learnbuffett.com/concepts/%E4%BF%9D%E9%99%A9%E6%B5%AE%E5%AD%98%E9%87%91)
 
@@ -54,7 +56,7 @@
 
 在估计价值和买入价格之间留出空间，以承受预测误差。
 
-检索词 · 安全邊際 margin of safety 折扣
+检索词 · 安全邊際, margin of safety, safety margin
 
 [奥马哈来信](https://omaha-letters-buffett.vercel.app/#entry/margin-of-safety) · [本站导读所链接的资料](https://www.berkshirehathaway.com/letters/1992.html) · [内在价值](https://omaha-letters-buffett.vercel.app/#entry/intrinsic-value) · [本杰明·格雷厄姆](https://omaha-letters-buffett.vercel.app/#entry/graham) · [市场先生](https://omaha-letters-buffett.vercel.app/#entry/mr-market) · [1992 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-1992) · [1958 巴菲特致合伙人信](https://omaha-letters-buffett.vercel.app/read/?id=partnership-1958-%25E5%25B7%25B4%25E8%258F%25B2%25E7%2589%25B9%25E8%2587%25B4%25E5%2590%2588%25E4%25BC%2599%25E4%25BA%25BA%25E4%25BF%25A1) · [1961 巴菲特致合伙人信](https://omaha-letters-buffett.vercel.app/read/?id=partnership-1961-%25E5%25B7%25B4%25E8%258F%25B2%25E7%2589%25B9%25E8%2587%25B4%25E5%2590%2588%25E4%25BC%2599%25E4%25BA%25BA%25E4%25BF%25A1) · [2023 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-2023) · [1997 年致股东信](https://omaha-letters-buffett.vercel.app/read/?id=letter-1997) · [参考条目](https://learnbuffett.com/concepts/%E5%AE%89%E5%85%A8%E8%BE%B9%E9%99%85)
 

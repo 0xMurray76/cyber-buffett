@@ -12,7 +12,7 @@ Each row points to an [Omaha Letters](https://omaha-letters-buffett.vercel.app/)
 
 ## Read across sources
 
-- [Concepts and English search terms](wiki/concepts.md)
+- [Bilingual glossary and term definitions](wiki/concepts.md)
 - [Companies and historical cases](wiki/companies.md)
 - [People](wiki/people.md)
 - [Cross-year reading paths](wiki/reading-paths.md)
