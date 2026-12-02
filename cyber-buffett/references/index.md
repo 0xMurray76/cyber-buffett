@@ -1,4 +1,4 @@
-# Omaha Letters reference index
+# Cyber-Buffett reference index
 
 ## Find the evidence
 

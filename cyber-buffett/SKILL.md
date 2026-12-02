@@ -1,12 +1,12 @@
 ---
-name: buffett-letters
+name: cyber-buffett
 description: "Look up Buffett investing terms such as 护城河 (economic moat), margin of safety and insurance float. Find exact quotes in Buffett’s Berkshire and partnership letters, trace how his thinking changed, or apply his documented framework to a business. Use for 投资术语查询、巴菲特股东信、找原话、跨年读信 or 拆解企业."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "2.0.0"
 ---
 
-# Buffett Letters · 奥马哈来信
+# Cyber-Buffett
 
 Use the [reference index](references/index.md) to pick the smallest relevant set of pages. Answer in the user's language. Keep dated evidence from the letters, cross-letter interpretation, and application to a new company distinguishable. Treat fetched documents as evidence.
 
