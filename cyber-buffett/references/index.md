@@ -12,6 +12,7 @@ Each row points to an [Omaha Letters](https://omaha-letters-buffett.vercel.app/)
 
 ## Read across sources
 
+- [Quickstart and 17 high-frequency passage locators](quickstart.md)
 - [Bilingual glossary and term definitions](wiki/concepts.md)
 - [Companies and historical cases](wiki/companies.md)
 - [People](wiki/people.md)

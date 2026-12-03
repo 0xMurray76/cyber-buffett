@@ -4,14 +4,20 @@
 
 An open-source Agent Skill for reading Warren Buffett’s letters, learning investing terms, and analyzing businesses from primary sources.
 
-[当前版本 v2.0.0](https://github.com/Alexlee9898/buffett-letters/releases/tag/v2.0.0) · [技能文件](cyber-buffett/SKILL.md) · [投资术语词典](cyber-buffett/references/wiki/concepts.md)
+[当前版本 v2.1.0](https://github.com/Alexlee9898/buffett-letters/releases/tag/v2.1.0) · [单文件入口与 17 个原文定位](cyber-buffett/references/quickstart.md) · [投资术语词典](cyber-buffett/references/wiki/concepts.md)
 
 ## 在 ChatGPT 里一句话使用 · Use in ChatGPT
 
 把下面一句话发给可以联网的 ChatGPT，把最后的问题换成你想问的内容。
 
 ```text
-请联网读取 https://raw.githubusercontent.com/Alexlee9898/buffett-letters/main/cyber-buffett/SKILL.md 及其链接的参考资料，在本对话中按 Cyber-Buffett 的流程回答「护城河是什么意思？」
+请联网读取 https://raw.githubusercontent.com/Alexlee9898/buffett-letters/main/cyber-buffett/references/quickstart.md ，然后用 Cyber-Buffett 回答「护城河是什么意思？」
+```
+
+常见问题只需读取这个文件。逐字核验时，再按页码打开原信。ChatGPT 如果无法打开 GitHub，可以把[单文件入口](cyber-buffett/references/quickstart.md)的正文复制到聊天中，或直接用这句简版指令。
+
+```text
+请用 Cyber-Buffett 的方式解释护城河，用一句话说明它怎样保护企业的长期资本回报，并用喜诗糖果举例。出处指向巴菲特 2007 财年股东信 PDF 第 5–6 页。如果读不到原信，给出处并标明逐字引文尚未核对。
 ```
 
 想把 Cyber-Buffett 留在工作区供以后使用，可以在支持 Skills 的工作区发送下面这句，再按 ChatGPT 的提示确认安装。 [ChatGPT Skills 官方说明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
@@ -43,7 +49,7 @@ git clone https://github.com/Alexlee9898/buffett-letters.git
 
 已有旧版的用户可以安装新版技能，并改用 `cyber-buffett` 调用。旧版技能名是 `buffett-letters`。
 
-**English quick start.** In ChatGPT with web access, ask it to read [SKILL.md](https://raw.githubusercontent.com/Alexlee9898/buffett-letters/main/cyber-buffett/SKILL.md) and its linked references, then use Cyber-Buffett to answer your question. In Claude Code or Codex, copy the skill directory to your skills folder and use `/cyber-buffett` or `$cyber-buffett`.
+**English quick start.** Ask ChatGPT to read the quickstart and answer your question using Cyber-Buffett. In Claude Code or Codex, copy the skill directory to your skills folder and use `/cyber-buffett` or `$cyber-buffett`. [Open the quickstart](https://raw.githubusercontent.com/Alexlee9898/buffett-letters/main/cyber-buffett/references/quickstart.md)
 
 ## 资料覆盖与引用 · Sources
 
