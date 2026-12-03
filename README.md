@@ -4,14 +4,14 @@
 
 An open-source Agent Skill for reading Warren Buffett’s letters, learning investing terms, and analyzing businesses from primary sources.
 
-[当前版本 v2.1.0](https://github.com/Alexlee9898/buffett-letters/releases/tag/v2.1.0) · [17 个原信定位](cyber-buffett/references/quickstart.md) · [投资术语词典](cyber-buffett/references/wiki/concepts.md)
+[当前版本 v2.1.0](https://github.com/Alexlee9898/cyber-buffett/releases/tag/v2.1.0) · [17 个原信定位](cyber-buffett/references/quickstart.md) · [投资术语词典](cyber-buffett/references/wiki/concepts.md)
 
 ## 在 ChatGPT 里一句话开始安装 · Install in ChatGPT
 
 在支持 Skills 的 ChatGPT 工作区，选择 `@skill-creator` 后发送下面一句话。也可以从 **Plugins → Skills → Add → Create with chat** 启动。
 
 ```text
-请从 https://github.com/Alexlee9898/buffett-letters/tree/v2.1.0/cyber-buffett 读取完整的 Cyber-Buffett 技能目录，保留 SKILL.md、全部参考文件及其相对路径，创建名为 Cyber-Buffett 的工作区技能，并给我安装确认。
+请从 https://github.com/Alexlee9898/cyber-buffett/tree/v2.1.0/cyber-buffett 读取完整的 Cyber-Buffett 技能目录，保留 SKILL.md、全部参考文件及其相对路径，创建名为 Cyber-Buffett 的工作区技能，并给我安装确认。
 ```
 
 这句话会启动创建流程。ChatGPT 可能会追问，出现安装提示后按提示确认。安装后可以在 **Skills → Installed** 找到 Cyber-Buffett，并在新对话里通过 `@` 菜单选择它。该流程需要工作区启用 Skills，且 ChatGPT 能读取 GitHub 上的技能文件。 [ChatGPT Skills 官方说明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
@@ -30,7 +30,7 @@ An open-source Agent Skill for reading Warren Buffett’s letters, learning inve
 先克隆仓库。
 
 ```bash
-git clone https://github.com/Alexlee9898/buffett-letters.git
+git clone https://github.com/Alexlee9898/cyber-buffett.git
 ```
 
 - **Claude Code**　将仓库中的 `cyber-buffett` 文件夹复制到 `~/.claude/skills/` 或项目的 `.claude/skills/`，输入 `/cyber-buffett 护城河是什么意思？`。 [Claude Code Skills 官方说明](https://code.claude.com/docs/en/skills)
@@ -39,7 +39,7 @@ git clone https://github.com/Alexlee9898/buffett-letters.git
 
 已有旧版的用户可以安装新版技能，并改用 `cyber-buffett` 调用。旧版技能名是 `buffett-letters`。
 
-**English quick start.** In a ChatGPT workspace with Skills enabled, ask `@skill-creator` to create a reusable Cyber-Buffett skill from the complete directory, preserving `SKILL.md` and all references, then confirm installation when prompted. In Claude Code or Codex, copy the skill directory to your skills folder and use `/cyber-buffett` or `$cyber-buffett`. [Cyber-Buffett skill directory](https://github.com/Alexlee9898/buffett-letters/tree/v2.1.0/cyber-buffett)
+**English quick start.** In a ChatGPT workspace with Skills enabled, ask `@skill-creator` to create a reusable Cyber-Buffett skill from the complete directory, preserving `SKILL.md` and all references, then confirm installation when prompted. In Claude Code or Codex, copy the skill directory to your skills folder and use `/cyber-buffett` or `$cyber-buffett`. [Cyber-Buffett skill directory](https://github.com/Alexlee9898/cyber-buffett/tree/v2.1.0/cyber-buffett)
 
 ## 资料覆盖与引用 · Sources
 

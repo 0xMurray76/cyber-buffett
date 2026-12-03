@@ -4,10 +4,10 @@
 
 ## 四种问法 · Four ways to use it
 
-- **查术语** · 输入「护城河」「護城河」「economic moat」或其他投资术语即可。先用一句话解释，再给一个例子或判断方法。超过词表范围时，可读[完整词典](https://raw.githubusercontent.com/Alexlee9898/buffett-letters/main/cyber-buffett/references/wiki/concepts.md)。
+- **查术语** · 输入「护城河」「護城河」「economic moat」或其他投资术语即可。先用一句话解释，再给一个例子或判断方法。超过词表范围时，可读[完整词典](https://raw.githubusercontent.com/Alexlee9898/cyber-buffett/main/cyber-buffett/references/wiki/concepts.md)。
 - **查原话** · 用下表定位。对传言明确区分「已核实原话」「有类似表述」和「尚未找到出处」。核对作者、原句和上下文后再引用。英文原句和中文译意分别标明。打不开英文原信时，可以给中文释义与查阅链接，并说明逐字措辞有待核对。
-- **跨年读信** · 先说明何时、在什么条件下作出判断，再找转折与后来补充的条件。已有问题可直接用下表对应行。系统学习可继续看[跨年阅读路线](https://raw.githubusercontent.com/Alexlee9898/buffett-letters/main/cyber-buffett/references/wiki/reading-paths.md)。
-- **拆解企业** · 先解释它怎么赚钱，再给最支持竞争优势的一条证据，以及什么情况会推翻判断。用年报或用户提供的资料支持公司事实，标清报告期。缺少数据时说明缺哪一项，以及它会影响什么判断。需要估值时再展开[公司研究框架](https://raw.githubusercontent.com/Alexlee9898/buffett-letters/main/cyber-buffett/references/wiki/company-framework.md)。
+- **跨年读信** · 先说明何时、在什么条件下作出判断，再找转折与后来补充的条件。已有问题可直接用下表对应行。系统学习可继续看[跨年阅读路线](https://raw.githubusercontent.com/Alexlee9898/cyber-buffett/main/cyber-buffett/references/wiki/reading-paths.md)。
+- **拆解企业** · 先解释它怎么赚钱，再给最支持竞争优势的一条证据，以及什么情况会推翻判断。用年报或用户提供的资料支持公司事实，标清报告期。缺少数据时说明缺哪一项，以及它会影响什么判断。需要估值时再展开[公司研究框架](https://raw.githubusercontent.com/Alexlee9898/cyber-buffett/main/cyber-buffett/references/wiki/company-framework.md)。
 
 ## 常用术语 · Key terms
 
@@ -46,4 +46,4 @@
 | 巴菲特怎么谈投资和用人的错误？ | [2024 财年，开头，PDF 第 1 页](https://www.berkshirehathaway.com/letters/2024ltr.pdf#page=1) | 他把买错业务与用错人都列为错误，并强调尽早纠正。 |
 | 为什么早期更看重权益回报而非每股盈利增长？ | [1977 财年，信首，搜索 `beginning equity capital`](https://www.berkshirehathaway.com/letters/1977.html) | 如果投入的股东资本涨得更快，每股盈利增加也可能伴随更低的资本回报。 |
 
-其他年份和主题可查[资料总索引](https://raw.githubusercontent.com/Alexlee9898/buffett-letters/main/cyber-buffett/references/index.md)。
+其他年份和主题可查[资料总索引](https://raw.githubusercontent.com/Alexlee9898/cyber-buffett/main/cyber-buffett/references/index.md)。
